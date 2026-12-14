@@ -29,7 +29,7 @@ const TRUST_BADGES = [
   {
     icon: ShieldCheck,
     title: "Store Warranty",
-    subtitle: "Up to 1 Year protected coverage",
+    subtitle: "12-Day Phone-to-Phone & 1-Year Software",
   },
   {
     icon: Award,
@@ -80,7 +80,7 @@ export function HeroSection() {
               KOKO &amp; Credit Card
             </span>{" "}
             installments, seamless trade-in upgrades, and our signature Kandyan
-            gift box with every purchase.
+            Magnetic Gift Box or Canvas Tote with every purchase.
           </p>
 
           {/* Primary CTAs */}

@@ -120,15 +120,6 @@ export function ContactAndFooter() {
                   Packaging &amp; Warranty
                 </Link>
               </li>
-              <li>
-                <Link
-                  href="/admin"
-                  className="inline-flex items-center gap-1.5 hover:text-[#D91E2A] dark:hover:text-[#F5B82E] transition-colors"
-                >
-                  <ShieldCheck className="w-3.5 h-3.5" />
-                  <span>Admin Panel</span>
-                </Link>
-              </li>
             </ul>
           </div>
 
@@ -196,9 +187,18 @@ export function ContactAndFooter() {
             © {new Date().getFullYear()} {STORE_INFO.name} (
             {STORE_INFO.website}). All rights reserved.
           </p>
-          <p>
-            Brand New &amp; Certified Pre-Owned iPhones • Sri Lanka
-          </p>
+          <div className="flex items-center gap-4">
+            <p>
+              Brand New &amp; Certified Pre-Owned iPhones • Sri Lanka
+            </p>
+            <Link
+              href="/admin"
+              className="inline-flex items-center gap-1 text-[11px] opacity-60 hover:opacity-100 hover:text-[#D91E2A] dark:hover:text-[#F5B82E] transition-all"
+            >
+              <ShieldCheck className="w-3 h-3" />
+              <span>Admin</span>
+            </Link>
+          </div>
         </div>
       </div>
     </footer>

@@ -106,8 +106,8 @@ export function CatalogSection({
           </h2>
           <p className="text-sm sm:text-base text-[#5B5852] dark:text-zinc-300">
             Every unit undergoes multi-point diagnostic inspection, carries an
-            authentic battery health guarantee, and ships in our custom Kandyan
-            gift box.
+            authentic battery health guarantee, and comes with our custom
+            Kandyan Magnetic Gift Box or Canvas Tote.
           </p>
         </div>
 

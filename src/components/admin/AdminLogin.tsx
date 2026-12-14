@@ -38,7 +38,7 @@ export function AdminLogin({ onSuccess }: AdminLoginProps) {
       };
 
       if (!res.ok || !data.authenticated || !data.admin || !data.token) {
-        setError(data.error || "Authentication failed.");
+        setError(data.error || "Invalid email or password.");
         return;
       }
 
@@ -48,28 +48,10 @@ export function AdminLogin({ onSuccess }: AdminLoginProps) {
         token: data.token,
       });
     } catch {
-      // Offline / static fallback validation matching API credentials
-      if (
-        email.trim().toLowerCase() === "admin@theappleplace.lk" &&
-        password === "admin123"
-      ) {
-        onSuccess({
-          email: "admin@theappleplace.lk",
-          name: "Store Manager",
-          token: "tap-local-session",
-        });
-      } else {
-        setError("Invalid email or password.");
-      }
+      setError("Unable to reach authentication service. Please try again.");
     } finally {
       setSubmitting(false);
     }
-  };
-
-  const fillDemo = () => {
-    setEmail("admin@theappleplace.lk");
-    setPassword("admin123");
-    setError("");
   };
 
   return (
@@ -136,7 +118,7 @@ export function AdminLogin({ onSuccess }: AdminLoginProps) {
                 required
                 value={email}
                 onChange={(e) => setEmail(e.target.value)}
-                placeholder="admin@theappleplace.lk"
+                placeholder="Enter admin email"
                 className="w-full px-4 py-3 rounded-xl bg-[#FBF7EE] dark:bg-[#0B0B0F] border border-[#FDEBD0] dark:border-white/15 text-sm text-[#0B0B0F] dark:text-white focus:outline-none focus:ring-2 focus:ring-[#D91E2A]/40"
               />
             </div>
@@ -155,7 +137,7 @@ export function AdminLogin({ onSuccess }: AdminLoginProps) {
                   required
                   value={password}
                   onChange={(e) => setPassword(e.target.value)}
-                  placeholder="••••••••"
+                  placeholder="Enter password"
                   className="w-full pl-4 pr-11 py-3 rounded-xl bg-[#FBF7EE] dark:bg-[#0B0B0F] border border-[#FDEBD0] dark:border-white/15 text-sm text-[#0B0B0F] dark:text-white focus:outline-none focus:ring-2 focus:ring-[#D91E2A]/40"
                 />
                 <button
@@ -188,25 +170,6 @@ export function AdminLogin({ onSuccess }: AdminLoginProps) {
               <span>{submitting ? "Signing In..." : "Sign In to Dashboard"}</span>
             </button>
           </form>
-
-          {/* Subtle Demo Login Hint */}
-          <div className="rounded-2xl p-3.5 bg-[#FBF7EE] dark:bg-white/[0.04] border border-[#FDEBD0] dark:border-white/10 flex items-center justify-between gap-3">
-            <div className="text-xs text-[#5B5852] dark:text-zinc-400 leading-snug">
-              <p className="font-semibold text-[#0B0B0F] dark:text-white">
-                Demo Access
-              </p>
-              <p className="mt-0.5 font-mono text-[11px]">
-                admin@theappleplace.lk / admin123
-              </p>
-            </div>
-            <button
-              type="button"
-              onClick={fillDemo}
-              className="shrink-0 px-3 py-1.5 rounded-lg bg-white dark:bg-[#0B0B0F] border border-[#FDEBD0] dark:border-white/15 text-xs font-bold text-[#D91E2A] dark:text-[#F5B82E] hover:border-[#D91E2A] transition-colors cursor-pointer"
-            >
-              Auto-Fill
-            </button>
-          </div>
         </div>
       </div>
     </div>

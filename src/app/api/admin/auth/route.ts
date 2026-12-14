@@ -1,8 +1,8 @@
 import { NextResponse } from "next/server";
 
-const DEMO_ADMIN_EMAIL =
-  process.env.ADMIN_EMAIL ?? "admin@theappleplace.lk";
-const DEMO_ADMIN_PASSWORD = process.env.ADMIN_PASSWORD ?? "admin123";
+const ADMIN_EMAIL =
+  process.env.ADMIN_EMAIL ?? "theappleplace.info@gmail.com";
+const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD ?? "Theappleplace@2026";
 
 export async function POST(request: Request) {
   try {
@@ -13,14 +13,11 @@ export async function POST(request: Request) {
     const email = String(body.email ?? "").trim().toLowerCase();
     const password = String(body.password ?? "");
 
-    if (
-      email === DEMO_ADMIN_EMAIL.toLowerCase() &&
-      password === DEMO_ADMIN_PASSWORD
-    ) {
+    if (email === ADMIN_EMAIL.toLowerCase() && password === ADMIN_PASSWORD) {
       return NextResponse.json({
         authenticated: true,
         admin: {
-          email: DEMO_ADMIN_EMAIL,
+          email: ADMIN_EMAIL,
           name: "Store Manager",
           role: "Administrator",
         },
@@ -31,7 +28,7 @@ export async function POST(request: Request) {
     return NextResponse.json(
       {
         authenticated: false,
-        error: "Invalid email or password. Please check the demo credentials.",
+        error: "Invalid email or password.",
       },
       { status: 401 }
     );

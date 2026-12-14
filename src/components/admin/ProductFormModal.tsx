@@ -71,9 +71,9 @@ const INITIAL_FORM: ProductInput = {
   colorHex: "#8E8B82",
   priceLkr: 285000,
   discountedPriceLkr: null,
-  warranty: "6 Months Store Warranty",
+  warranty: "Phone-to-Phone 12 Day Warranty & 1 Year Software Warranty",
   boxAccessories:
-    "Original Box, USB-C Cable, Signature Kandyan Gift Box & Reusable Tote Bag",
+    "Original Box, USB-C Cable, Magnetic Gift Box or Canvas Tote",
   stockStatus: "In Stock",
   imageUrl: "/images/products/iphone-16-pro-natural.jpg",
   featured: false,
@@ -81,7 +81,7 @@ const INITIAL_FORM: ProductInput = {
     "100% Genuine Apple Unit",
     "3uTools Verified Diagnostic Pass",
     "KOKO 3-Installment Eligible",
-    "Kandyan Gift Box Included",
+    "Magnetic Gift Box or Canvas Tote Included",
   ],
 };
 
@@ -583,7 +583,7 @@ export function ProductFormModal({
                 onChange={(e) =>
                   setForm((p) => ({ ...p, warranty: e.target.value }))
                 }
-                placeholder="e.g., 6 Months Store Warranty"
+                placeholder="e.g., Phone-to-Phone 12 Day Warranty & 1 Year Software Warranty"
                 className="w-full px-4 py-2.5 rounded-xl bg-[#FBF7EE] dark:bg-[#0B0B0F] border border-[#FDEBD0] dark:border-white/15 text-sm text-[#0B0B0F] dark:text-white"
               />
             </div>
@@ -602,7 +602,7 @@ export function ProductFormModal({
                 onChange={(e) =>
                   setForm((p) => ({ ...p, boxAccessories: e.target.value }))
                 }
-                placeholder="Original Box, USB-C Cable, Kandyan Gift Box"
+                placeholder="Original Box, USB-C Cable, Magnetic Gift Box or Canvas Tote"
                 className="w-full px-4 py-2.5 rounded-xl bg-[#FBF7EE] dark:bg-[#0B0B0F] border border-[#FDEBD0] dark:border-white/15 text-sm text-[#0B0B0F] dark:text-white"
               />
             </div>

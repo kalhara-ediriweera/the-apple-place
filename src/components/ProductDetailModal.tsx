@@ -107,7 +107,7 @@ export function ProductDetailModal({
               <p className="text-xs text-[#5B5852] dark:text-zinc-300 leading-snug">
                 Includes our{" "}
                 <strong className="text-[#0B0B0F] dark:text-white">
-                  Kandyan Magnetic Gift Box &amp; Reusable Tote Bag
+                  Magnetic Gift Box or Canvas Tote
                 </strong>
                 .
               </p>

@@ -31,7 +31,7 @@ const LUXURY_PILLARS = [
     icon: Gift,
     title: "Signature Kandyan Gift Packaging",
     description:
-      "Every device is presented inside our bespoke white Kandyan magnetic gift box accompanied by our reusable red-handle canvas tote bag.",
+      "Every device comes presented with either our bespoke white Kandyan Magnetic Gift Box or our reusable red-handle Canvas Tote.",
   },
 ];
 
@@ -78,7 +78,7 @@ export function PackagingShowcase() {
                   Complimentary With Every iPhone Purchase
                 </span>
                 <span className="text-[#5B5852] dark:text-zinc-400 font-medium">
-                  Magnetic Gift Box + Canvas Tote
+                  Magnetic Gift Box or Canvas Tote
                 </span>
               </div>
             </div>

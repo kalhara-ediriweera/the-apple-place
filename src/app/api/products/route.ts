@@ -42,10 +42,13 @@ export async function POST(request: Request) {
         body.discountedPriceLkr && Number(body.discountedPriceLkr) > 0
           ? Math.round(Number(body.discountedPriceLkr))
           : null,
-      warranty: String(body.warranty || "6 Months Store Warranty").trim(),
+      warranty: String(
+        body.warranty ||
+          "Phone-to-Phone 12 Day Warranty & 1 Year Software Warranty"
+      ).trim(),
       boxAccessories: String(
         body.boxAccessories ||
-          "Original Box, USB-C Cable, Signature Kandyan Gift Box & Tote Bag"
+          "Original Box, USB-C Cable, Magnetic Gift Box or Canvas Tote"
       ).trim(),
       stockStatus: body.stockStatus ?? "In Stock",
       imageUrl: String(

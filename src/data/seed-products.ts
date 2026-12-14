@@ -1,5 +1,8 @@
 import { Product } from "@/types/product";
 
+const WARRANTY_TEXT =
+  "Phone-to-Phone 12 Day Warranty & 1 Year Software Warranty";
+
 export const SEED_PRODUCTS: Product[] = [
   {
     id: "tap-iphone-16-pro-max-256-desert",
@@ -13,9 +16,9 @@ export const SEED_PRODUCTS: Product[] = [
     colorHex: "#C8A882",
     priceLkr: 435000,
     discountedPriceLkr: 415000,
-    warranty: "1 Year Apple + Store Warranty",
+    warranty: WARRANTY_TEXT,
     boxAccessories:
-      "Sealed Apple Box, Braided USB-C Cable, Signature Kandyan Gift Box & Reusable Tote Bag",
+      "Sealed Apple Box, Braided USB-C Cable, Magnetic Gift Box or Canvas Tote",
     stockStatus: "In Stock",
     imageUrl: "/images/products/iphone-16-pro-max-desert.jpg",
     featured: true,
@@ -39,9 +42,9 @@ export const SEED_PRODUCTS: Product[] = [
     colorHex: "#8E8B82",
     priceLkr: 365000,
     discountedPriceLkr: null,
-    warranty: "1 Year Apple + Store Warranty",
+    warranty: WARRANTY_TEXT,
     boxAccessories:
-      "Sealed Apple Box, Braided USB-C Cable, Signature Kandyan Gift Box & Reusable Tote Bag",
+      "Sealed Apple Box, Braided USB-C Cable, Magnetic Gift Box or Canvas Tote",
     stockStatus: "In Stock",
     imageUrl: "/images/products/iphone-16-pro-natural.jpg",
     featured: true,
@@ -65,9 +68,9 @@ export const SEED_PRODUCTS: Product[] = [
     colorHex: "#4F69C6",
     priceLkr: 289000,
     discountedPriceLkr: 275000,
-    warranty: "1 Year Apple + Store Warranty",
+    warranty: WARRANTY_TEXT,
     boxAccessories:
-      "Sealed Apple Box, Braided USB-C Cable, Signature Kandyan Gift Box & Reusable Tote Bag",
+      "Sealed Apple Box, Braided USB-C Cable, Magnetic Gift Box or Canvas Tote",
     stockStatus: "In Stock",
     imageUrl: "/images/products/iphone-16-ultramarine.jpg",
     featured: false,
@@ -91,9 +94,9 @@ export const SEED_PRODUCTS: Product[] = [
     colorHex: "#2A2A2E",
     priceLkr: 315000,
     discountedPriceLkr: 295000,
-    warranty: "6 Months Store Warranty",
+    warranty: WARRANTY_TEXT,
     boxAccessories:
-      "Original Box, Genuine USB-C Cable, Diagnostic Report, Kandyan Gift Box & Tote Bag",
+      "Original Box, Genuine USB-C Cable, Diagnostic Report, Magnetic Gift Box or Canvas Tote",
     stockStatus: "In Stock",
     imageUrl: "/images/products/iphone-15-pro-max-black.jpg",
     featured: true,
@@ -117,9 +120,9 @@ export const SEED_PRODUCTS: Product[] = [
     colorHex: "#3B4B59",
     priceLkr: 248000,
     discountedPriceLkr: null,
-    warranty: "6 Months Store Warranty",
+    warranty: WARRANTY_TEXT,
     boxAccessories:
-      "USB-C Charging Cable, Tempered Glass Applied, Signature Kandyan Gift Box & Tote Bag",
+      "USB-C Charging Cable, Tempered Glass Applied, Magnetic Gift Box or Canvas Tote",
     stockStatus: "Limited Stock",
     imageUrl: "/images/products/iphone-15-pro-blue.jpg",
     featured: false,
@@ -143,9 +146,9 @@ export const SEED_PRODUCTS: Product[] = [
     colorHex: "#F3C6D0",
     priceLkr: 215000,
     discountedPriceLkr: 198000,
-    warranty: "6 Months Store Warranty",
+    warranty: WARRANTY_TEXT,
     boxAccessories:
-      "USB-C Cable, 20W Adapter Check, Signature Kandyan Gift Box & Tote Bag",
+      "USB-C Cable, 20W Adapter Check, Magnetic Gift Box or Canvas Tote",
     stockStatus: "Sold Out",
     imageUrl: "/images/products/iphone-15-pink.jpg",
     featured: false,
@@ -169,9 +172,9 @@ export const SEED_PRODUCTS: Product[] = [
     colorHex: "#594F63",
     priceLkr: 240000,
     discountedPriceLkr: 225000,
-    warranty: "6 Months Store Warranty",
+    warranty: WARRANTY_TEXT,
     boxAccessories:
-      "Original Box, Lightning to USB-C Cable, Signature Kandyan Gift Box & Tote Bag",
+      "Original Box, Lightning to USB-C Cable, Magnetic Gift Box or Canvas Tote",
     stockStatus: "In Stock",
     imageUrl: "/images/products/iphone-14-pro-max-purple.jpg",
     featured: false,
@@ -195,9 +198,9 @@ export const SEED_PRODUCTS: Product[] = [
     colorHex: "#1F242D",
     priceLkr: 142000,
     discountedPriceLkr: null,
-    warranty: "3 Months Store Warranty",
+    warranty: WARRANTY_TEXT,
     boxAccessories:
-      "Lightning to USB-C Cable, Diagnostic Certificate, Signature Kandyan Gift Box & Tote Bag",
+      "Lightning to USB-C Cable, Diagnostic Certificate, Magnetic Gift Box or Canvas Tote",
     stockStatus: "In Stock",
     imageUrl: "/images/products/iphone-13-midnight.jpg",
     featured: false,
@@ -220,9 +223,9 @@ export const SEED_PRODUCTS: Product[] = [
     colorHex: "#F5F5F7",
     priceLkr: 72000,
     discountedPriceLkr: 68500,
-    warranty: "1 Year Apple Warranty",
+    warranty: WARRANTY_TEXT,
     boxAccessories:
-      "Factory Sealed Apple Box, MagSafe USB-C Case, Silicone Ear Tips & Kandyan Tote",
+      "Factory Sealed Apple Box, MagSafe USB-C Case, Silicone Ear Tips, Magnetic Gift Box or Canvas Tote",
     stockStatus: "In Stock",
     imageUrl: "/images/products/airpods-pro-2.jpg",
     featured: false,

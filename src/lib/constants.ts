@@ -64,6 +64,10 @@ export const APPLE_COLOR_PRESETS = [
   { name: "White", hex: "#F5F5F7" },
 ] as const;
 
-export const INVENTORY_STORAGE_KEY = "tap_inventory_v1";
+export const INVENTORY_STORAGE_KEY = "tap_inventory_v2";
 export const THEME_STORAGE_KEY = "tap_theme";
-export const ADMIN_AUTH_STORAGE_KEY = "tap_admin_session_v1";
+export const ADMIN_AUTH_STORAGE_KEY = "tap_admin_session_v2";
+
+export const STANDARD_WARRANTY =
+  "Phone-to-Phone 12 Day Warranty & 1 Year Software Warranty";
+export const STANDARD_PACKAGING = "Magnetic Gift Box or Canvas Tote";

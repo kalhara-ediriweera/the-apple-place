@@ -6,7 +6,6 @@ import {
   Menu,
   Moon,
   Search,
-  ShieldCheck,
   Sun,
   X,
   MessageCircle,
@@ -134,15 +133,6 @@ export function Navbar({
               )}
             </button>
 
-            {/* Subtle Admin Link */}
-            <Link
-              href="/admin"
-              className="hidden sm:inline-flex items-center gap-1.5 px-3 py-2 rounded-full border border-[#FDEBD0] dark:border-white/15 bg-white dark:bg-[#141419] text-xs font-semibold text-[#0B0B0F]/75 dark:text-white/80 hover:text-[#D91E2A] dark:hover:text-[#F5B82E] hover:border-[#D91E2A]/40 transition-all"
-            >
-              <ShieldCheck className="w-3.5 h-3.5 text-[#D91E2A] dark:text-[#F5B82E]" />
-              <span>Admin</span>
-            </Link>
-
             {/* Mobile Hamburger */}
             <button
               type="button"
@@ -206,14 +196,6 @@ export function Navbar({
                     {item.label}
                   </Link>
                 ))}
-                <Link
-                  href="/admin"
-                  onClick={() => setMobileMenuOpen(false)}
-                  className="px-4 py-3 rounded-xl text-base font-medium text-[#0B0B0F] dark:text-white hover:bg-[#FBF7EE] dark:hover:bg-[#141419] flex items-center gap-2"
-                >
-                  <ShieldCheck className="w-4 h-4 text-[#D91E2A] dark:text-[#F5B82E]" />
-                  Admin Inventory Panel
-                </Link>
               </nav>
             </div>
 
