@@ -10,6 +10,10 @@ import {
   X,
   MessageCircle,
 } from "lucide-react";
+import {
+  NavbarKandyanTrim,
+  NavbarMalWelOrnament,
+} from "@/components/KandyanMotifs";
 import { ThemeLogo } from "@/components/ThemeLogo";
 import { useTheme } from "@/components/ThemeProvider";
 import { STORE_INFO } from "@/lib/constants";
@@ -48,8 +52,25 @@ export function Navbar({
 
   return (
     <>
-      <header className="sticky top-0 z-40 w-full backdrop-blur-xl bg-white/90 dark:bg-[#0B0B0F]/90 border-b border-[#FDEBD0] dark:border-white/10 transition-colors duration-300">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-3">
+      <header className="sticky top-0 z-40 w-full overflow-hidden backdrop-blur-xl bg-gradient-to-r from-[#FBF7EE]/95 via-white/95 to-[#FBF7EE]/95 dark:from-[#161214]/95 dark:via-[#0B0B0F]/95 dark:to-[#161214]/95 transition-colors duration-300 shadow-xs">
+        {/* Top & bottom Kandyan crimson-gold cultural border lines */}
+        <NavbarKandyanTrim />
+
+        {/* Left & Right symmetrical Sri Lankan "Mal Wel" floral vines */}
+        <div
+          className="pointer-events-none select-none absolute left-0 top-0 bottom-0 overflow-hidden w-[64px] sm:w-[125px] md:w-[145px] lg:w-[132px] xl:w-[178px] 2xl:w-[236px] flex items-center opacity-90 sm:opacity-95 [mask-image:linear-gradient(to_right,black_72%,transparent_100%)]"
+          aria-hidden="true"
+        >
+          <NavbarMalWelOrnament side="left" className="h-20 w-[232px] shrink-0" />
+        </div>
+        <div
+          className="pointer-events-none select-none absolute right-0 top-0 bottom-0 overflow-hidden w-[64px] sm:w-[125px] md:w-[145px] lg:w-[132px] xl:w-[178px] 2xl:w-[236px] flex items-center opacity-90 sm:opacity-95 scale-x-[-1] [mask-image:linear-gradient(to_right,black_72%,transparent_100%)]"
+          aria-hidden="true"
+        >
+          <NavbarMalWelOrnament side="right" className="h-20 w-[232px] shrink-0" />
+        </div>
+
+        <div className="relative z-10 max-w-6xl mx-auto px-12 sm:px-24 lg:px-24 xl:px-20 2xl:px-8 h-20 flex items-center justify-between gap-3">
           {/* Brand Logo (auto-switches light/dark) */}
           <Link
             href="/#home"
