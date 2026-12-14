@@ -12,7 +12,7 @@ export const STORE_INFO = {
   whatsappNumber: "94703167070",
   email: "TheApplePlace.info@gmail.com",
   website: "www.Theappleplace.lk",
-  location: "Colombo, Sri Lanka • Islandwide Insured Delivery",
+  location: "Tangalle, Sri Lanka • Islandwide Insured Delivery",
 } as const;
 
 export const SERIES_OPTIONS: ProductSeries[] = [

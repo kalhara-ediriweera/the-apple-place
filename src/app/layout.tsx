@@ -23,7 +23,8 @@ export const metadata: Metadata = {
   keywords: [
     "iPhone Sri Lanka",
     "The Apple Place",
-    "Used iPhone Colombo",
+    "Used iPhone Tangalle",
+    "iPhone Tangalle",
     "Brand New iPhone Sri Lanka",
     "KOKO iPhone Sri Lanka",
     "iPhone Exchange Sri Lanka",

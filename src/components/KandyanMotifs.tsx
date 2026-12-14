@@ -183,7 +183,7 @@ export function NavbarMalWelOrnament({
         />
       </g>
 
-      {/* Hero 12-petal Kandyan Rosette Blossom (left corner centerpiece) */}
+      {/* Hero 12-petal Kandyan Rosette Blossom (corner centerpiece) */}
       <g transform="translate(38 38)">
         {[0, 30, 60, 90, 120, 150, 180, 210, 240, 270, 300, 330].map(
           (deg) => (

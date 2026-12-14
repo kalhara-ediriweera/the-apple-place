@@ -7,7 +7,7 @@ import { LiyaVelaDivider } from "@/components/KandyanMotifs";
 import { ProductCard } from "@/components/ProductCard";
 import { ProductDetailModal } from "@/components/ProductDetailModal";
 import { CONDITION_OPTIONS, SERIES_OPTIONS } from "@/lib/constants";
-import { getEffectivePrice } from "@/lib/format";
+import { getEffectivePrice, matchesSearchQuery } from "@/lib/format";
 import { Product, ProductCondition, ProductSeries } from "@/types/product";
 
 type SeriesFilter = "All" | ProductSeries;
@@ -17,6 +17,7 @@ type SortOption = "featured" | "price-asc" | "price-desc" | "battery-desc";
 interface CatalogSectionProps {
   searchQuery: string;
   onSearchChange: (value: string) => void;
+  onSelectProduct?: (product: Product) => void;
 }
 
 const SERIES_TABS: SeriesFilter[] = ["All", ...SERIES_OPTIONS];
@@ -25,13 +26,22 @@ const CONDITION_TABS: ConditionFilter[] = ["All", ...CONDITION_OPTIONS];
 export function CatalogSection({
   searchQuery,
   onSearchChange,
+  onSelectProduct,
 }: CatalogSectionProps) {
   const { products, loading } = useInventory();
   const [selectedSeries, setSelectedSeries] = useState<SeriesFilter>("All");
   const [selectedCondition, setSelectedCondition] =
     useState<ConditionFilter>("All");
   const [sortBy, setSortBy] = useState<SortOption>("featured");
-  const [activeProduct, setActiveProduct] = useState<Product | null>(null);
+  const [internalProduct, setInternalProduct] = useState<Product | null>(null);
+
+  const handleOpenProduct = (product: Product) => {
+    if (onSelectProduct) {
+      onSelectProduct(product);
+    } else {
+      setInternalProduct(product);
+    }
+  };
 
   const seriesCounts = useMemo(() => {
     const map: Record<string, number> = { All: products.length };
@@ -52,10 +62,8 @@ export function CatalogSection({
       if (selectedCondition !== "All" && item.condition !== selectedCondition) {
         return false;
       }
-      if (q) {
-        const haystack =
-          `${item.modelName} ${item.series} ${item.colorName} ${item.storage} ${item.condition}`.toLowerCase();
-        if (!haystack.includes(q)) return false;
+      if (q && !matchesSearchQuery(item, q)) {
+        return false;
       }
       return true;
     });
@@ -243,19 +251,21 @@ export function CatalogSection({
               <ProductCard
                 key={product.id}
                 product={product}
-                onViewSpecs={setActiveProduct}
+                onViewSpecs={handleOpenProduct}
               />
             ))}
           </div>
         )}
       </div>
 
-      {/* Product Detail & KOKO Calculator Modal */}
-      <ProductDetailModal
-        key={activeProduct?.id ?? "closed"}
-        product={activeProduct}
-        onClose={() => setActiveProduct(null)}
-      />
+      {/* Fallback Modal when CatalogSection is rendered standalone */}
+      {!onSelectProduct && (
+        <ProductDetailModal
+          key={internalProduct?.id ?? "closed"}
+          product={internalProduct}
+          onClose={() => setInternalProduct(null)}
+        />
+      )}
     </section>
   );
 }

@@ -112,7 +112,7 @@ export function HeroSection() {
             <div className="flex flex-wrap items-center justify-between gap-2 px-3 py-2 mb-2 rounded-xl bg-[#FBF7EE]/90 dark:bg-white/[0.04] border border-[#FDEBD0]/80 dark:border-white/10 text-xs">
               <div className="flex items-center gap-2 font-medium text-[#0B0B0F] dark:text-white">
                 <span className="inline-block w-2 h-2 rounded-full bg-emerald-500 animate-pulse" />
-                <span>In-Stock Colombo &amp; Islandwide Express Delivery</span>
+                <span>In-Stock Tangalle &amp; Islandwide Express Delivery</span>
               </div>
               <div className="flex items-center gap-3 text-[#5B5852] dark:text-zinc-300 font-medium">
                 <span>Brand New &amp; Pre-Owned</span>

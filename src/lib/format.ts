@@ -123,3 +123,18 @@ export function buildWhatsAppGeneralUrl(customMessage?: string): string {
     text
   )}`;
 }
+
+/**
+ * Matches a product against a multi-word live search query across model, series, color, storage, and condition.
+ */
+export function matchesSearchQuery(product: Product, query: string): boolean {
+  const tokens = query
+    .trim()
+    .toLowerCase()
+    .split(/\s+/)
+    .filter(Boolean);
+  if (tokens.length === 0) return true;
+  const haystack =
+    `${product.modelName} ${product.series} ${product.colorName} ${product.storage} ${product.condition}`.toLowerCase();
+  return tokens.every((token) => haystack.includes(token));
+}

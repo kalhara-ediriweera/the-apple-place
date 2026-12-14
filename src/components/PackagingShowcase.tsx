@@ -25,7 +25,7 @@ const LUXURY_PILLARS = [
     icon: Truck,
     title: "Islandwide Delivery / Store Pickup",
     description:
-      "Same-day personal hand delivery across Colombo & suburbs, plus insured next-day express courier anywhere across Sri Lanka.",
+      "Same-day local pickup & delivery in Tangalle, plus insured next-day express courier anywhere across Sri Lanka.",
   },
   {
     icon: Gift,

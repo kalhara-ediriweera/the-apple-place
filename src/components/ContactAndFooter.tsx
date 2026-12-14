@@ -67,15 +67,15 @@ export function ContactAndFooter() {
 
       {/* Main Footer Grid */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
-        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-[#FDEBD0] dark:border-white/10">
-          <div className="md:col-span-5 space-y-4">
+        <div className="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-[#FDEBD0] dark:border-white/10 items-start">
+          <div className="md:col-span-6 lg:col-span-4 space-y-4">
             <Link href="/#home" className="inline-block">
               <ThemeLogo size="md" />
             </Link>
             <p className="text-sm text-[#5B5852] dark:text-zinc-400 max-w-sm leading-relaxed">
               {STORE_INFO.tagline}. Brand New &amp; Certified Pre-Owned iPhones,
-              Exchange Ok, KOKO &amp; Credit Card Payments, delivered in luxury
-              Sri Lankan Kandyan packaging.
+              Exchange Ok, KOKO &amp; Credit Card Payments, presented with our
+              Magnetic Gift Box or Canvas Tote.
             </p>
             <div className="flex items-center gap-2 text-xs text-[#5B5852] dark:text-zinc-400">
               <MapPin className="w-4 h-4 text-[#D91E2A] dark:text-[#F5B82E] shrink-0" />
@@ -83,7 +83,7 @@ export function ContactAndFooter() {
             </div>
           </div>
 
-          <div className="md:col-span-3 space-y-3">
+          <div className="md:col-span-6 lg:col-span-2 space-y-3">
             <h3 className="text-xs font-bold uppercase tracking-widest text-[#0B0B0F] dark:text-white">
               Quick Navigation
             </h3>
@@ -123,60 +123,72 @@ export function ContactAndFooter() {
             </ul>
           </div>
 
-          <div className="md:col-span-4 space-y-4">
-            <h3 className="text-xs font-bold uppercase tracking-widest text-[#0B0B0F] dark:text-white">
-              Direct Contact &amp; Payments
-            </h3>
-            <ul className="space-y-2.5 text-sm text-[#5B5852] dark:text-zinc-300">
-              <li>
-                <a
-                  href={`tel:+94703167070`}
-                  className="inline-flex items-center gap-2 hover:text-[#D91E2A] dark:hover:text-[#F5B82E]"
-                >
-                  <Phone className="w-4 h-4 text-[#D91E2A] dark:text-[#F5B82E]" />
-                  <span className="font-semibold">{STORE_INFO.phoneDisplay}</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  href={`mailto:${STORE_INFO.email}`}
-                  className="inline-flex items-center gap-2 hover:text-[#D91E2A] dark:hover:text-[#F5B82E]"
-                >
-                  <Mail className="w-4 h-4 text-[#D91E2A] dark:text-[#F5B82E]" />
-                  <span>{STORE_INFO.email}</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  href={`https://${STORE_INFO.website}`}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center gap-2 hover:text-[#D91E2A] dark:hover:text-[#F5B82E]"
-                >
-                  <Globe className="w-4 h-4 text-[#D91E2A] dark:text-[#F5B82E]" />
-                  <span>{STORE_INFO.website}</span>
-                </a>
-              </li>
-            </ul>
+          <div className="md:col-span-12 lg:col-span-6 flex flex-col sm:flex-row sm:items-start sm:justify-between lg:justify-end gap-8 lg:gap-8 xl:gap-10">
+            <div className="space-y-4">
+              <h3 className="text-xs font-bold uppercase tracking-widest text-[#0B0B0F] dark:text-white">
+                Direct Contact &amp; Payments
+              </h3>
+              <ul className="space-y-2.5 text-sm text-[#5B5852] dark:text-zinc-300">
+                <li>
+                  <a
+                    href={`tel:+94703167070`}
+                    className="inline-flex items-center gap-2 hover:text-[#D91E2A] dark:hover:text-[#F5B82E]"
+                  >
+                    <Phone className="w-4 h-4 text-[#D91E2A] dark:text-[#F5B82E]" />
+                    <span className="font-semibold">{STORE_INFO.phoneDisplay}</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href={`mailto:${STORE_INFO.email}`}
+                    className="inline-flex items-center gap-2 hover:text-[#D91E2A] dark:hover:text-[#F5B82E]"
+                  >
+                    <Mail className="w-4 h-4 text-[#D91E2A] dark:text-[#F5B82E]" />
+                    <span>{STORE_INFO.email}</span>
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href={`https://${STORE_INFO.website}`}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center gap-2 hover:text-[#D91E2A] dark:hover:text-[#F5B82E]"
+                  >
+                    <Globe className="w-4 h-4 text-[#D91E2A] dark:text-[#F5B82E]" />
+                    <span>{STORE_INFO.website}</span>
+                  </a>
+                </li>
+              </ul>
 
-            {/* Payment Badges */}
-            <div className="pt-2">
-              <p className="text-[11px] uppercase tracking-wider text-[#5B5852] dark:text-zinc-400 mb-2">
-                Accepted Payment Methods
-              </p>
-              <div className="flex flex-wrap gap-2">
-                {["KOKO", "VISA", "Mastercard", "Cash"].map((badge) => (
-                  <span
-                    key={badge}
-                    className={`px-3 py-1 rounded-lg text-xs font-extrabold tracking-wide border ${
-                      badge === "KOKO"
+              {/* Payment Badges */}
+              <div className="pt-2">
+                <p className="text-[11px] uppercase tracking-wider text-[#5B5852] dark:text-zinc-400 mb-2">
+                  Accepted Payment Methods
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {["KOKO", "VISA", "Mastercard", "Cash"].map((badge) => (
+                    <span
+                      key={badge}
+                      className={`px-3 py-1 rounded-lg text-xs font-extrabold tracking-wide border ${badge === "KOKO"
                         ? "tap-gradient-bg text-white border-transparent"
                         : "bg-white dark:bg-[#141419] text-[#0B0B0F] dark:text-white border-[#FDEBD0] dark:border-white/15"
-                    }`}
-                  >
-                    {badge}
-                  </span>
-                ))}
+                        }`}
+                    >
+                      {badge}
+                    </span>
+                  ))}
+                </div>
+              </div>
+            </div>
+
+            {/* Transparent Traditional Kandyan Heritage Emblem on Footer Side */}
+            <div className="flex items-center justify-center sm:justify-end shrink-0">
+              <div className="relative p-2 rounded-3xl dark:bg-[radial-gradient(circle,rgba(251,247,238,0.16)_0%,transparent_72%)]">
+                <img
+                  src="/images/kandyan-heritage.png"
+                  alt="Traditional Sri Lankan Kandyan Heritage — 1840"
+                  className="w-36 sm:w-40 lg:w-44 max-w-[176px] h-auto object-contain select-none"
+                />
               </div>
             </div>
           </div>
